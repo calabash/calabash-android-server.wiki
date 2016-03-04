@@ -1,5 +1,3 @@
-# Debugging calabash-android-server's TestServer.apk
-
 ## Get the code
 Clone [calabash-android](https://github.com/calabash/calabash-android) and [calabash-android-server](https://github.com/calabash/calabash-android-server) within the same parent directory, for example:
 
