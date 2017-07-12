@@ -81,7 +81,7 @@ If you later make any modifications to the source code then you just need to run
 1. Open _Settings -> Developer options_.
 1. Enable _USB debugging_.
 1. Tap _Select debug app_ and select your test app.
-1. Enable _Wait for debugger_.
+1. If you need to debug loading processes: Enable _Wait for debugger_.
 
 ## Debugging
 
@@ -109,7 +109,6 @@ If you later make any modifications to the source code then you just need to run
     reinstall_test_server
     ```
 
-1. In _Android Studio_, select _Run -> Debug ‘TestServer’_.
 1. In the _calabash-android console_, launch the apps:
 
     ```
