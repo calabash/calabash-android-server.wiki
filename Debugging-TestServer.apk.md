@@ -115,7 +115,8 @@ If you later make any modifications to the source code then you just need to run
     ```
     start_test_server_in_background
     ```
-
+1. In _Android Studio_, select _Run -> Attach debugger to Android process_.
+1. Tick _Show all processes_, select the app and click _OK_.
 1. Set a breakpoint in _Android Studio_. For example, on the first line of the `executeQuery` method in `sh.calaba.instrumentationbackend.query.Query` which can be found in the file `~/calabash/calabash-android-server/server/instrumentation-backend/src/sh.calaba/instrumentationbackend/query/Query.java`.
 
 1. In the _calabash-android console_, execute calabash commands to cause the breakpoint to be hit, for example: 
